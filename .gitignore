@@ -28,7 +28,7 @@ env/
 *.sqlite3
 
 # Environment / secrets
-.env.*
+.env
 !.env.example
 *.env.local
 *.env.development.local
